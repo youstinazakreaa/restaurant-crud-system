@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/all.min.css">
+
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/main.css">
+
+</head>
+<body>
+    <h2 class="text-center ">resturant menu</h2>
+    <div class="container col-md-5">
+        
+             <div class="card">
+                <div class="card-bady">
+                    <h3 class="text-center fw-blod display-5">add order</h3>
+                    <div class="row gx-3 gy-3">
+                        <div class="col-md-6">
+                             <input type="text" placeholder="dish name" id="name" class="form-control">
+
+                        </div>
+                                    <div class="col-md-6">
+                          <input type="number" placeholder="price"id="price" class="form-control">
+
+                    </div>
+            
+                     <div class="col-md-6">
+                        <input type="number" placeholder="amount"id="amount" class="form-control">
+
+                     </div>
+                        <div class="col-md-6">
+                           <input type="text" placeholder="category"id="category" class="form-control">
+
+                        </div>
+                        <div class="col-md-12">
+                            <input type="text" placeholder="img src"id="img" class="form-control">
+                        </div> 
+                        <div class="col-md-6">
+                            <button class="btn btn-warning w-100" id="addbtn">add order</button>
+                        </div>
+                        <div class="col-md-6">
+                             <button class="btn btn-info w-100">reset all</button>
+                        </div>
+                    
+
+                    </div>
+                </div>
+
+             </div>
+        </div>
+    </div>
+     <h2 class="text-center fw-blod display-2 ">Menu</h2>
+    <div class="container col-md-5">
+        <div class="card">
+            <div class="card-body">
+                 <div class="row">
+            <div class="col-md-6">
+              <h4>Order Count : <span id="ordercount"> </span></h4>
+            </div>
+            <div class="col-md-6">
+              <div class="d-grid">
+                <button id="deleteallbtn" class="btn btn-danger"> Delete All </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="emptyorder" class="alert alert-danger fw-bold text-center">Empty orders</div>
+        <table class="table table-dark table-striped">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Price</th>
+                    <th>Amount</th>
+                    <th>category</th>
+                    <th>Img</th>
+                    <th colspan="3">Action</th>
+                </tr>
+            </thead>
+            <tbody id="tbody">
+
+            </tbody>
+        </table>
+            </div>
+        </div>
+    </div>
+<div id="layout" class="none"></div>
+
+
+
+
+
+    <script src="./js/main.js"></script>
+</body>
+</html>
